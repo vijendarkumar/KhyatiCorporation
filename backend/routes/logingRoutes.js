@@ -69,6 +69,7 @@ router.get("/users", async (req, res) => {
   }
 });
 
+<<<<<<< HEAD
 router.post("/logout", (req, res) => {
   res.json({
     success: true,
@@ -76,4 +77,6 @@ router.post("/logout", (req, res) => {
   });
 });
 
+=======
+>>>>>>> abd292a00848f3886191ab7336477fb452bb7ae1
 module.exports = router;

@@ -6,8 +6,13 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
 <<<<<<< HEAD
+<<<<<<< HEAD
     "start": "node server.js",
     "dev": "nodemon server.js"
+=======
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+>>>>>>> 69b6de78ecca44c582825ad483fd8d847380f96a
 =======
     "start": "node server.js",
     "dev": "nodemon server.js"
